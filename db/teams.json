@@ -1,0 +1,11 @@
+{
+  "c0d5140e-540d-47ab-9b3e-6f26bc982376": {
+    "name": "Engineering Team",
+    "description": "Updated backend team",
+    "admin": "d24bc7e4-3b76-4a2b-a423-24c5f94af190",
+    "members": [
+      "87d5742b-efe0-4a25-bb80-90ff0c305b11"
+    ],
+    "creation_time": "2026-01-02T14:40:53.124357Z"
+  }
+}
